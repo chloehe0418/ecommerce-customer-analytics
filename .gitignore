@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data files
+data/raw/*
+!data/raw/README.md
+
+data/processed/*
+!data/processed/README.md
+
+# Tableau temporary files
+*.twb~
+*.tmp
+
+# Tableau temporary / recovery files
+*.twbr
